@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Proposal</title><style>
+body{margin:0;display:flex;justify-content:center;align-items:center;height:100vh;background:linear-gradient(135deg,#ff9ecb,#ffd6e7);font-family:Arial}
+.card{background:#fff;padding:28px;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.2);width:360px;text-align:center;position:relative}
+h1{color:#e91e63;font-size:30px}button{padding:10px 22px;border:0;border-radius:10px;font-size:18px;color:#fff;cursor:pointer;position:absolute}
+#yes{background:#4caf50;left:60px;bottom:20px}#no{background:#f44336;right:60px;bottom:20px}#msg{display:none;color:#e91e63;font-size:22px;margin-top:20px}
+.area{height:90px;position:relative}
+</style></head><body><div class='card'><h3>From Chandra Prakash ❤️</h3><h1>Will You Be Mine Forever, Parshita?</h1><p>You make my world brighter every day. 💖</p><div class='area'><button id='yes'>Yes ❤️</button><button id='no'>No 💔</button></div><div id='msg'>🎉 Thank you, Parshita! ❤️<br>I promise to cherish you forever. 🌹</div></div>
+<script>
+let no=document.getElementById('no');
+no.onmouseover=()=>{no.style.left=(Math.random()*220)+'px';no.style.top=(Math.random()*50)+'px';no.style.right='auto';no.style.bottom='auto';};
+no.ontouchstart=(e)=>{e.preventDefault();no.onmouseover();};
+document.getElementById('yes').onclick=()=>{document.getElementById('msg').style.display='block';document.querySelector('.area').style.display='none';document.querySelector('p').style.display='none';};
+</script></body></html>
